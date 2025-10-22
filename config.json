@@ -1,0 +1,9 @@
+{
+  "two_captcha_api_key": "",
+  "request_timeout": 15,
+  "max_retries": 4,
+  "backoff_base": 1.5,
+  "blacklist_threshold": 3,
+  "test_url": "https://httpbin.org/ip",
+  "use_playwright": false
+}
